@@ -18,7 +18,7 @@ public class BallView : MonoBehaviour
 
     }
 
-    void OnCollisionEnter2D(Collision2D collision)
+    void OnCollisionEnter(Collision collision)
     {
         Vector2 normal = collision.contacts[0].normal;
         Vector2 reflected = Vector2.Reflect(rb.linearVelocity.normalized, normal);
